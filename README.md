@@ -102,4 +102,4 @@ Prices and contact details were collected manually and may be out of date.
 - Mark Azer Fouad
 - Shahd Ebrahim Ahmed
 
-Supervised by Dr. Hany Said, Dr. Mohamed Kazem, Eng. Samaa Mohamed Talaat and Eng. Rahma Khaled.
+Supervised by Dr. Hany Said, Dr. Mohammed Kazim, Eng. Samaa Mohamed Talaat and Eng. Rahma Khaled.
