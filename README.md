@@ -6,7 +6,7 @@ An Arabic Android app that brings restaurant menus and contact details in El-Mah
 
 ## Download
 
-[Download the Android app](https://drive.google.com/file/d/1pVQ1abszXZSKzf1ibbbA5DLqSvvnV-wg/view?usp=drivesdk) (Android 7.0 or later)
+[Download the Android app](https://drive.google.com/file/d/1SJZU3oQ6AS_kNPQIKE_cdwqAlxbJXoIf/view?usp=drive_link) (Android 7.0 or later)
 
 ## Screenshots
 
