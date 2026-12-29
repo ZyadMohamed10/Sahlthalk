@@ -1,6 +1,6 @@
-# Menu El Mahalla (منيو المحلة)
+# Sahlthalk (سهلتهالك)
 
-[![Android CI](https://github.com/ZyadMohamed10/Menu-El-Mahala/actions/workflows/android.yml/badge.svg)](https://github.com/ZyadMohamed10/Menu-El-Mahala/actions/workflows/android.yml)
+[![Android CI](https://github.com/ZyadMohamed10/Sahlthalk/actions/workflows/android.yml/badge.svg)](https://github.com/ZyadMohamed10/Sahlthalk/actions/workflows/android.yml)
 
 An Arabic Android app that brings restaurant menus and contact details in El-Mahalla El-Kubra, Egypt, into one offline directory.
 
@@ -43,8 +43,8 @@ An Arabic Android app that brings restaurant menus and contact details in El-Mah
 Requirements: a version of Android Studio that supports Android Gradle Plugin 9.4, and Android SDK 37.
 
 ```bash
-git clone https://github.com/ZyadMohamed10/Menu-El-Mahala.git
-cd Menu-El-Mahala
+git clone https://github.com/ZyadMohamed10/Sahlthalk.git
+cd Sahlthalk
 ./gradlew assembleDebug
 ```
 
